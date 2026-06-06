@@ -1,0 +1,10 @@
+langchain>=0.1.16
+langchain-ollama>=0.1.1
+langgraph>=0.0.39
+langsmith>=0.1.50
+langchainhub>=0.1.15
+wbdata>=0.3.0
+pandas>=2.0.0
+SQLAlchemy>=2.0.0
+pytest>=8.0.0
+python-dotenv>=1.0.1
